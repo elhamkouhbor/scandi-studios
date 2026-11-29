@@ -56,9 +56,10 @@ h1, h2, .logo {
       background: var(--card-white);
       padding: 48px 40px;
       border-radius: 28px; /* Mjuka, rundade hörn */
-      max-width: 460px;
+      max-width: 560px;
       width: 100%;
       box-shadow: 0 10px 40px rgba(38, 37, 36, 0.04);
+      box-sizing: border-box; /*så att paddingen inte trycker ut bredden i mobilen*/
     }
 
     h1 {
