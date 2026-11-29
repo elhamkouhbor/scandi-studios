@@ -8,6 +8,7 @@
 <!-- typsnitten från google fonts -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&amp;family=Jost:wght@300;400;500&amp;display=swap">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="boka.css">
 </head>
 
 <body>
@@ -35,6 +36,82 @@
 <main id="innehall">
   <!-- bokning + avboka - Evelina skriver här -->
 
+
+    <div class="booking-card">
+      <h1>boka din klass</h1>
+      <p class="subtitle">välj pass, datum och tid för din nästa session.</p>
+
+      <form>
+        <!-- Steg 1: Välj klass -->
+        <div class="form-group">
+          <label class="field-label" for="service">01 — klass</label>
+          <select id="service" name="service">
+            <option value="Matwork">Matwork</option>
+            <option value="Hot Pilates">Hot pilates</option>
+            <option value="Reformer pilates">Reformer pilates</option>
+            <option value="Barre">Barre</option>
+            <option value="Mamma pilates">Mamma pilates</option>
+            <option value="60+ pilates">60+ pilates</option>
+          </select>
+        </div>
+
+        <!-- Steg 2: Välj datum -->
+        <div class="form-group">
+          <label class="field-label" for="date">02 — datum</label>
+          <input type="date" id="date" name="date">
+        </div>
+
+        <!-- Steg 3: Välj tid -->
+        <div class="form-group">
+          <label class="field-label">03 — tillgängliga tider</label>
+          <div class="time-grid">
+            <input type="radio" id="t1" name="time" value="07:30">
+            <label for="t1">07:30</label>
+
+            <input type="radio" id="t2" name="time" value="09:00" checked>
+            <label for="t2">09:00</label>
+
+            <input type="radio" id="t3" name="time" value="11:30">
+            <label for="t3">11:30</label>
+
+            <input type="radio" id="t4" name="time" value="16:15">
+            <label for="t4">16:15</label>
+
+            <input type="radio" id="t5" name="time" value="17:30">
+            <label for="t5">17:30</label>
+
+            <input type="radio" id="t6" name="time" value="18:45">
+            <label for="t6">18:00</label>
+          </div>
+        </div>
+
+        <!-- Steg 4: Kontaktuppgifter -->
+        <div class="form-group">
+          <label class="field-label" for="name">04 — dina uppgifter</label>
+          <input type="text" id="name" placeholder="för- och efternamn" style="margin-bottom: 10px;">
+          <input type="email" id="email" placeholder="e-postadress">
+        </div>
+
+        <!-- Länk som triggar popupen -->
+        <a href="#bekraftelse" class="submit-btn">Reservera plats</a>
+      </form>
+    </div>
+
+
+  <!-- Minimalistisk bekräftelseruta -->
+  <div id="bekraftelse" class="modal-overlay">
+    <div class="modal-box">
+      <span class="modal-tag">bekräftelse</span>
+      <h2>Vi ses på mattan</h2>
+      <p>
+        Din plats är reserverad. Vi har skickat bokningsdetaljer och dörrkod till din e-post.
+      </p>
+      <a href="#" class="close-btn">klar</a>
+    </div>
+  </div>
+
+
+</html>
   <!-- slut bokning + avboka -->
 </main>
 

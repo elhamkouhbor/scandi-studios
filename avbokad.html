@@ -8,6 +8,7 @@
 <!-- typsnitten från google fonts -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&amp;family=Jost:wght@300;400;500&amp;display=swap">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="boka.css">
 </head>
 
 <body>
@@ -34,18 +35,78 @@
 
 <main id="innehall">
   <!-- när man har avbokat ett pass -->
-  <section class="sektion">
-    <p class="liten-text">Avbokat</p>
-    <h1>Passet är avbokat</h1>
-    <p>Tack för att du avbokade. Platsen går nu till någon annan. Välkommen tillbaka när det passar dig.</p>
-    <p>
-      <a class="knapp" href="boka.html">Boka ett nytt pass</a>
-      <a class="knapp-ram" href="index.html">Till startsidan</a>
-    </p>
-  </section>
+ <div class="booking-card">
+      <h1>Avboka Pass</h1>
+      <p class="subtitle">välj pass, datum och tid för avbokning.</p>
+
+      <form>
+        <!-- Steg 1: Välj klass -->
+        <div class="form-group">
+          <label class="field-label" for="service">01 — klass</label>
+          <select id="service" name="service">
+            <option value="Matwork">Matwork</option>
+            <option value="Hot Pilates">Hot pilates</option>
+            <option value="Reformer pilates">Reformer pilates</option>
+            <option value="Barre">Barre</option>
+            <option value="Mamma pilates">Mamma pilates</option>
+            <option value="60+ pilates">60+ pilates</option>
+          </select>
+        </div>
+
+        <!-- Steg 2: Välj datum -->
+        <div class="form-group">
+          <label class="field-label" for="date">02 — datum</label>
+          <input type="date" id="date" name="date">
+        </div>
+
+        <!-- Steg 3: Välj tid -->
+        <div class="form-group">
+          <label class="field-label">03 — tillgängliga tider</label>
+          <div class="time-grid">
+            <input type="radio" id="t1" name="time" value="07:30">
+            <label for="t1">07:30</label>
+
+            <input type="radio" id="t2" name="time" value="09:00" checked>
+            <label for="t2">09:00</label>
+
+            <input type="radio" id="t3" name="time" value="11:30">
+            <label for="t3">11:30</label>
+
+            <input type="radio" id="t4" name="time" value="16:15">
+            <label for="t4">16:15</label>
+
+            <input type="radio" id="t5" name="time" value="17:30">
+            <label for="t5">17:30</label>
+
+            <input type="radio" id="t6" name="time" value="18:45">
+            <label for="t6">18:00</label>
+          </div>
+        </div>
+
+        <!-- Steg 4: Kontaktuppgifter -->
+        <div class="form-group">
+          <label class="field-label" for="name">04 — dina uppgifter</label>
+          <input type="text" id="name" placeholder="för- och efternamn" style="margin-bottom: 10px;">
+          <input type="email" id="email" placeholder="e-postadress">
+        </div>
+
+        <!-- Länk som triggar popupen -->
+        <a href="#bekraftelse" class="submit-btn">Avboka Pass</a>
+      </form>
+    </div>
   <!-- slut -->
 </main>
-
+<!-- Minimalistisk bekräftelseruta -->
+  <div id="bekraftelse" class="modal-overlay">
+    <div class="modal-box">
+      <span class="modal-tag">bekräftelse</span>
+      <h2>Pass avbokat</h2>
+      <p>
+        Ditt pass har blivit avbokat. Vi har skickat bekräftelse till din e-post.
+      </p>
+      <a href="#" class="close-btn">klar</a>
+    </div>
+  </div>
 
 <!-- footer, också samma på alla sidor -->
 <footer>
@@ -55,7 +116,7 @@
   <nav aria-label="Sidfot">
     <a href="klasser.html">Våra klasser</a>
     <a href="boka.html">Boka klass</a>
-    <a href="boka.html#avboka">Avboka pass</a>
+    <a href="avbokad.html">Avboka pass</a>
     <a href="coffeelounge.html">Coffeelounge</a>
       <a href="event.html">Våra event</a>
     <a href="medlem.html">Bli medlem</a>
