@@ -16,7 +16,7 @@ h1, h2, .logo {
 
     body {
       font-family: 'Jost', sans-serif;
-      font-weight: 300; /* Ger en tunn och luftig känsla */
+      font-weight: 400; /* Ger en tunn och luftig känsla */
       background-color: var(--bg-cream);
       color: var(--text-dark);
       margin: 0;
@@ -71,8 +71,9 @@ h1, h2, .logo {
     }
 
     .subtitle {
-      color: var(--text-muted);
-      font-size: 14px;
+      color: var(--text-dark);
+      font-size: 15px;
+      font-weight: 400;
       margin-bottom: 36px;
     }
 
@@ -97,8 +98,8 @@ h1, h2, .logo {
       background-color: var(--bg-cream);
       border: 1px solid transparent;
       border-radius: 14px;
-      font-size: 14px;
-      color: var(--text-dark);
+      font-size: 15px;
+      color: var(--btn-dark);
       box-sizing: border-box;
       font-family: inherit;
       transition: all 0.2s;
