@@ -464,3 +464,25 @@ footer p {
     padding: 24px;
   }
 }
+
+/* Susanne – startsida och kontaktsida */
+
+.stor-bild.startsida-hero h1 {
+  font-size: clamp(40px, 8vw, 110px);
+  line-height: 0.95;
+  max-width: none;
+}
+
+.bild-text.kontakt {
+  align-items: start;
+}
+
+.bild-text.kontakt h2 {
+  font-size: 36px;
+}
+
+@media (min-width: 761px) {
+  .bild-text.kontakt {
+    grid-template-columns: 1fr 1.4fr;
+  }
+}
