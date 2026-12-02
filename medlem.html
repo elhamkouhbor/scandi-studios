@@ -8,6 +8,7 @@
 <!-- typsnitten från google fonts -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&amp;family=Jost:wght@300;400;500&amp;display=swap">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="medlem.css">
 </head>
 
 <body>
@@ -34,7 +35,85 @@
 
 <main id="innehall">
   <!-- bli medlem - Evelina skriver här -->
+ <section class="membership-section">
+    <div class="membership-header">
+      <h1>Bli medlem</h1>
+      <p class="subtitle">Välj det upplägg som passar din rutin bäst</p>
+  </div>
 
+  <div class="pricing-grid">
+    <!-- Kort 1 -->
+    <div class="price-card">
+      <div>
+        <div class="plan-name">01 — Enstaka tillfällen</div>
+        <div class="plan-price">100 kr</div>
+        <p class="plan-desc">Perfekt för dig som vill träna flexibelt utan löpande abonnemang.</p>
+    <ul class="features-list">
+      <li>Boka online eller på plats</li>
+      <li>Tillgång till alla pilatesklasser</li>
+      <li>Ett enkelt sätt att prova på</li>
+    </ul>
+      </div>
+      <a href="#bli-medlem" class="plan-btn">Boka ett pass</a>
+    </div>
+
+    <!-- Kort 2 (Utvalt) -->
+    <div class="price-card featured">
+      <span class="badge">Mest populär</span>
+      <div>
+        <div class="plan-name">02 — Studio Unlimited</div>
+        <div class="plan-price">3000 kr <span>/ år</span></div>
+        <p class="plan-desc">För dig som vill göra pilates till en självklar del av veckan.</p>
+        <ul class="features-list">
+          <li>Obegränsat antal klasser i månaden</li>
+          <li>Förtur till bokning (14 dagar innan)</li>
+          <li>Ta med en vän gratis 1 gång/mån</li>
+          <li>10% rabatt på workshops & events</li>
+        </ul>
+      </div>
+      <a href="#bli-medlem" class="plan-btn">Bli medlem (unlimited)</a>
+    </div>
+
+    <!-- Kort 3 -->
+    <div class="price-card">
+      <div>
+        <div class="plan-name">03 — Bas</div>
+        <div class="plan-price">300 kr <span>/ mån</span></div>
+        <p class="plan-desc">En mjuk start med ett fast pass i veckan för kontinuitet.</p>
+        <ul class="features-list">
+          <li>4 valfria klasser per månad</li>
+          <li>Tillgång till alla ordinarie klasser</li>
+          <li>1 månads uppsägningstid</li>
+        </ul>
+      </div>
+      <a href="#bli-medlem" class="plan-btn">Bli medlem (bas)</a>
+    </div>
+  </div>
+</section>
+
+  <!-- Popup-ruta -->
+  <div id="bli-medlem" class="modal-overlay">
+    <div class="modal-box">
+      <a href="#" class="modal-close" aria-label="Stäng">&times;</a>
+      <h2>Bli medlem</h2>
+      <p>Välj ditt medlemskap och fyll i dina uppgifter nedan så återkommer vi med bekräftelse.</p>
+
+      <form>
+        <select name="plan" required>
+          <option value="" disabled selected>Välj medlemskap...</option>
+          <option value="enstaka">01 — Enstaka tillfällen (100 kr)</option>
+          <option value="unlimited">02 — Studio Unlimited (3000 kr / år)</option>
+          <option value="bas">03 — Bas (300 kr / mån)</option>
+        </select>
+
+        <input type="text" name="name" placeholder="För- och efternamn" required>
+        <input type="email" name="email" placeholder="E-postadress" required>
+        <input type="tel" name="phone" placeholder="Telefonnummer" required>
+
+        <button type="submit" class="modal-submit">Skicka anmälan</button>
+      </form>
+    </div>
+  </div>
 
   <!-- slut bli medlem -->
 </main>

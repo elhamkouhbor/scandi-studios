@@ -1,0 +1,333 @@
+:root {
+  --bg-cream: #F6EAD4;
+  --card-white: #fffaf2;
+  --card-featured: #fffdf9;
+  --text-dark: #594536;
+  --text-muted: #594D3A;
+  --border-soft: #f0e2c8;
+  --accent-taupe: #ddbaae;
+  --btn-dark: #262524;
+}
+
+/* Grundinställningar */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Jost', sans-serif;
+  font-weight: 400; /* Tydlig och lättläst text */
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Rubriker och logotyp */
+h1, h2, .logo, .plan-price {
+  font-family: 'Bodoni Moda', serif;
+  font-weight: 500;
+  color: var(--btn-dark);
+}
+
+/* Header & Navigering */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px 24px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+nav a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  margin-left: 24px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--btn-dark);
+}
+
+/* Huvudsektion */
+.membership-section {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 24px 96px;
+  text-align: center;
+}
+
+.membership-header {
+  max-width: 540px;
+  margin: 0 auto 56px;
+}
+
+.membership-header h1 {
+  margin: 0 0 12px 0;
+  font-size: 38px;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  color: var(--text-dark);
+  font-size: 15px;
+  margin: 0;
+}
+
+/* Rutnät för priskorten */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* Enskilt priskort */
+.price-card {
+  background: var(--card-white);
+  border-radius: 28px;
+  padding: 44px 34px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1.5px solid transparent;
+  box-shadow: 0 10px 40px rgba(38, 37, 36, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+}
+
+.price-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(38, 37, 36, 0.07);
+}
+
+/* Det utvalda / mest populära kortet */
+.price-card.featured {
+  border-color: var(--accent-taupe);
+  background: var(--card-featured);
+}
+
+.badge {
+  position: absolute;
+  top: -13px;
+  left: 34px;
+  background-color: var(--accent-taupe);
+  color: var(--btn-dark);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 50px;
+}
+
+.plan-name {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.plan-price {
+  font-size: 42px;
+  line-height: 1.1;
+  margin-bottom: 10px;
+  letter-spacing: -0.02em;
+}
+
+.plan-price span {
+  font-family: 'Jost', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-muted);
+  letter-spacing: 0;
+}
+
+.plan-desc {
+  font-size: 14px;
+  color: var(--text-dark);
+  margin: 0 0 28px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+/* Fördelslista */
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px 0;
+  flex-grow: 1;
+}
+
+.features-list li {
+  font-size: 14px;
+  color: var(--btn-dark);
+  margin-bottom: 14px;
+  padding-left: 24px;
+  position: relative;
+}
+
+.features-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--accent-taupe);
+  font-weight: 600;
+}
+
+/* Knappar i priskorten */
+.plan-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  padding: 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background-color: var(--bg-cream);
+  color: var(--btn-dark);
+  transition: all 0.2s ease;
+}
+
+.plan-btn:hover {
+  background-color: var(--accent-taupe);
+}
+
+.price-card.featured .plan-btn {
+  background-color: var(--btn-dark);
+  color: var(--card-white);
+}
+
+.price-card.featured .plan-btn:hover {
+  opacity: 0.85;
+}
+
+/* POPUP-FORMULÄR NÄR MAN KLICKAR "BLI MEDLEM" */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(38, 37, 36, 0.35);
+  backdrop-filter: blur(6px);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal-overlay:target {
+  display: flex !important;
+}
+
+.modal-box {
+  background: var(--card-white);
+  padding: 44px 36px;
+  border-radius: 28px;
+  max-width: 440px;
+  width: 100%;
+  text-align: left;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.14);
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 24px;
+  right: 26px;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.modal-box h2 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  text-transform: uppercase;
+}
+
+.modal-box p {
+  font-size: 14px;
+  color: var(--text-dark);
+  margin: 0 0 24px 0;
+}
+
+.modal-box input,
+.modal-box select {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background-color: var(--bg-cream);
+  border: 1px solid transparent;
+  border-radius: 14px;
+  font-size: 15px;
+  font-family: inherit;
+  color: var(--btn-dark);
+}
+
+.modal-box input:focus,
+.modal-box select:focus {
+  outline: none;
+  background-color: var(--card-white);
+  border-color: var(--btn-dark);
+}
+
+.modal-submit {
+  display: block;
+  width: 100%;
+  background-color: var(--btn-dark);
+  color: var(--card-white);
+  border: none;
+  padding: 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+/* Mobilanpassning */
+@media (max-width: 880px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 20px;
+  }
+  .membership-header h1 {
+    font-size: 30px;
+  }
+  .price-card {
+    padding: 36px 26px;
+  }
+}
