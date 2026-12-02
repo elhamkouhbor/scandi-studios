@@ -24,22 +24,11 @@ body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
-
 /* Rubriker och logotyp */
 h1, h2, .logo, .plan-price {
   font-family: 'Bodoni Moda', serif;
   font-weight: 500;
   color: var(--btn-dark);
-}
-
-/* Header & Navigering */
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  max-width: 1120px;
-  margin: 0 auto;
-  padding: 28px 24px;
 }
 
 .logo {
