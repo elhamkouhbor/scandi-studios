@@ -216,7 +216,7 @@ h1, h2, .logo {
       margin: 0 0 28px 0;
     }
 
-    .close-btn {
+    .booking-close-btn {
       display: inline-block;
       padding: 12px 32px;
       background: var(--btn-dark);
