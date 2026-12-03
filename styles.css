@@ -21,14 +21,25 @@
 
 body {
   margin:0;
-  background-color: #FFFAF2;
-  color: #594536;
+  background-color: var(--site-bg);
+  color: var(--text-dark);
   font-family: 'Jost', Arial, sans-serif;
   font-size: 18px;
   font-weight: 400;
   line-height: 1.65;
 }
 
+:root {
+  --site-bg: #FFFAF2;
+  --bg-cream: #F6EAD4;
+  --card-white: #f7f7f7;
+  --card-featured: #fffdf9;
+  --text-dark: #594536;
+  --text-muted: #594D3A;
+  --border-soft: #f0e2c8;
+  --accent-taupe: #ddbaae;
+  --btn-dark: #262524;
+}
 
 /* rubriker */
 h1, h2, h3, legend, summary {
@@ -417,6 +428,434 @@ footer nav {
 footer p {
   margin-left: auto;
   margin-right: auto;
+}
+
+/*bokning/avbokningssidan*/
+.booking-card {
+      background: var(--card-white);
+      padding: 48px 40px;
+      border-radius: 28px; /* Mjuka, rundade hörn */
+      border:1.5px solid var(--border-soft);
+      max-width: 560px;
+      width: 100%;
+      margin: 0 auto;
+      box-shadow: 0 10px 40px rgba(38, 37, 36, 0.10);
+      box-sizing: border-box; /*så att paddingen inte trycker ut bredden i mobilen*/
+    }
+    .booking-card form {
+      background: var(--card-white);
+      padding: 32px;
+    }
+.booking-card h1 {
+      margin: 0 0 8px 0;
+      font-size: 32px;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      text-transform: Uppercase;
+    }
+
+    .subtitle {
+      color: var(--text-dark);
+      font-size: 15px;
+      font-weight: 400;
+      margin-bottom: 36px;
+    }
+/* Formulärfält */
+    .form-group {
+      margin-bottom: 24px;
+    }
+
+    label.field-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    select, input[type="date"], input[type="text"], input[type="email"] {
+      width: 100%;
+      padding: 14px 16px;
+      background-color: var(--bg-cream);
+      border: 1px solid transparent;
+      border-radius: 14px;
+      font-size: 15px;
+      color: var(--btn-dark);
+      box-sizing: border-box;
+      font-family: inherit;
+      transition: all 0.2s;
+    }
+
+    select:focus, input:focus {
+      outline: none;
+      background-color: var(--card-white);
+      border-color: var(--text-dark);
+    }
+
+    .time-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .time-grid input[type="radio"] {
+      display: none;
+    }
+
+    .time-grid label {
+      display: block;
+      text-align: center;
+      padding: 11px 8px;
+      background-color: var(--bg-cream);
+      border: 1px solid transparent;
+      border-radius: 50px; /* Pillerform */
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-dark);
+      transition: all 0.2s ease;
+    }
+
+    .time-grid label:hover {
+      background-color: var(--accent-taupe);
+    }
+
+    .time-grid input[type="radio"]:checked + label {
+      background-color: var(--btn-dark);
+      color: var(--card-white);
+    }
+
+    /* Bekräfta-knapp */
+    .submit-btn {
+      display: block;
+      width: 100%;
+      background-color: var(--btn-dark);
+      color: var(--card-white);
+      text-align: center;
+      text-decoration: none;
+      padding: 16px;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 14px;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      margin-top: 32px;
+      transition: opacity 0.2s;
+      box-sizing: border-box;
+    }
+
+    .submit-btn:hover {
+      opacity: 0.85;
+    }
+
+    /* Minimalistisk Popup-bekräftelse */
+    .booking-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(38, 37, 36, 0.35);
+      backdrop-filter: blur(6px); /* Suddig bakgrund */
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .booking-modal-overlay:target {
+      display: flex !important
+    }
+
+    .booking-modal-box {
+      background: var(--bg-cream);
+      padding: 44px 36px;
+      border-radius: 28px;
+      max-width: 360px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+    }
+
+    .booking-modal-tag {
+      display: inline-block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .booking-modal-box h2 {
+      margin: 0 0 12px 0;
+      font-size: 26px;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+    }
+
+    .booking-modal-box p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin: 0 0 28px 0;
+    }
+
+    .booking-close-btn {
+      display: inline-block;
+      padding: 12px 32px;
+      background: var(--btn-dark);
+      color: var(--card-white);
+      text-decoration: none;
+      border-radius: 50px;
+      font-size: 13px;
+      text-transform: lowercase;
+    }
+
+/* medlemssidan*/
+/* Huvudsektion */
+.membership-section {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 24px 96px;
+  text-align: center;
+}
+
+.membership-header {
+  max-width: 540px;
+  margin: 0 auto 56px;
+}
+
+.membership-header h1 {
+  margin: 0 0 12px 0;
+  font-size: 38px;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  color: var(--text-dark);
+  font-size: 15px;
+  margin: 0;
+}
+
+/* Rutnät för priskorten */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* Enskilt priskort */
+.price-card {
+  background: #fffaf9;
+  border-radius: 28px;
+  border: 1px solid rgba(89, 69, 54, 0.12);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04),
+  0 12px 32px rgba(38, 37, 36, 0.08);
+  padding: 44px 34px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+}
+
+.price-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(38, 37, 36, 0.07);
+}
+
+/* Det utvalda / mest populära kortet */
+.price-card.featured {
+  border-color: var(--accent-taupe);
+  background: var(--card-featured);
+}
+
+.badge {
+  position: absolute;
+  top: -13px;
+  left: 34px;
+  background-color: var(--accent-taupe);
+  color: var(--btn-dark);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 50px;
+}
+
+.plan-name {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.plan-price {
+  font-size: 42px;
+  line-height: 1.1;
+  margin-bottom: 10px;
+  letter-spacing: -0.02em;
+}
+
+.plan-price span {
+  font-family: 'Jost', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-muted);
+  letter-spacing: 0;
+}
+
+.plan-desc {
+  font-size: 14px;
+  color: var(--text-dark);
+  margin: 0 0 28px 0;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+/* Fördelslista */
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 36px 0;
+  flex-grow: 1;
+}
+
+.features-list li {
+  font-size: 14px;
+  color: var(--btn-dark);
+  margin-bottom: 14px;
+  padding-left: 24px;
+  position: relative;
+}
+
+.features-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--accent-taupe);
+  font-weight: 600;
+}
+
+/* Knappar i priskorten */
+.plan-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  padding: 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background-color: var(--bg-cream);
+  color: var(--btn-dark);
+  transition: all 0.2s ease;
+}
+
+.plan-btn:hover {
+  background-color: var(--accent-taupe);
+}
+
+.price-card.featured .plan-btn {
+  background-color: var(--btn-dark);
+  color: var(--card-white);
+}
+
+.price-card.featured .plan-btn:hover {
+  opacity: 0.85;
+}
+
+/* POPUP-FORMULÄR NÄR MAN KLICKAR "BLI MEDLEM" */
+.membership-modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(38, 37, 36, 0.35);
+  backdrop-filter: blur(6px);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.membership-modal-overlay:target {
+  display: flex !important;
+}
+
+.membership-modal-box {
+  background: var(--card-white);
+  padding: 44px 36px;
+  border-radius: 28px;
+  max-width: 440px;
+  width: 100%;
+  text-align: left;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.14);
+  position: relative;
+}
+
+.membership-modal-close {
+  position: absolute;
+  top: 24px;
+  right: 26px;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.membership-modal-box h2 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  text-transform: uppercase;
+}
+
+.membership-modal-box p {
+  font-size: 14px;
+  color: var(--text-dark);
+  margin: 0 0 24px 0;
+}
+
+.membership-modal-box input,
+.membership-modal-box select {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background-color: var(--bg-cream);
+  border: 1px solid transparent;
+  border-radius: 14px;
+  font-size: 15px;
+  font-family: inherit;
+  color: var(--btn-dark);
+}
+
+.membership-modal-box input:focus,
+.membership-modal-box select:focus {
+  outline: none;
+  background-color: var(--card-white);
+  border-color: var(--btn-dark);
+}
+
+.membership-modal-submit {
+  display: block;
+  width: 100%;
+  background-color: var(--btn-dark);
+  color: var(--card-white);
+  border: none;
+  padding: 16px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-top: 8px;
 }
 
 
