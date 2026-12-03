@@ -62,7 +62,7 @@ h1, h2, .logo {
       box-sizing: border-box; /*så att paddingen inte trycker ut bredden i mobilen*/
     }
 
-    h1 {
+    .booking-card h1 {
       margin: 0 0 8px 0;
       font-size: 32px;
       font-weight: 500;
@@ -168,7 +168,7 @@ h1, h2, .logo {
     }
 
     /* Minimalistisk Popup-bekräftelse */
-    .modal-overlay {
+    .booking-modal-overlay {
       display: none;
       position: fixed;
       inset: 0;
@@ -180,11 +180,11 @@ h1, h2, .logo {
       padding: 20px;
     }
 
-    .modal-overlay:target {
+    .booking-modal-overlay:target {
       display: flex !important
     }
 
-    .modal-box {
+    .booking-modal-box {
       background: var(--bg-cream);
       padding: 44px 36px;
       border-radius: 28px;
@@ -193,7 +193,7 @@ h1, h2, .logo {
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
     }
 
-    .modal-tag {
+    .booking-modal-tag {
       display: inline-block;
       font-size: 11px;
       text-transform: uppercase;
@@ -202,7 +202,7 @@ h1, h2, .logo {
       margin-bottom: 12px;
     }
 
-    .modal-box h2 {
+    .booking-modal-box h2 {
       margin: 0 0 12px 0;
       font-size: 26px;
       font-weight: 500;
@@ -210,7 +210,7 @@ h1, h2, .logo {
       text-transform: uppercase;
     }
 
-    .modal-box p {
+    .booking-modal-box p {
       color: var(--text-muted);
       font-size: 14px;
       margin: 0 0 28px 0;

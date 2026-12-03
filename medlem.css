@@ -201,7 +201,7 @@ h1, h2, .logo, .plan-price {
 }
 
 /* POPUP-FORMULÄR NÄR MAN KLICKAR "BLI MEDLEM" */
-.modal-overlay {
+.membership-modal-overlay {
   display: none;
   position: fixed;
   inset: 0;
@@ -213,11 +213,11 @@ h1, h2, .logo, .plan-price {
   padding: 20px;
 }
 
-.modal-overlay:target {
+.membership-modal-overlay:target {
   display: flex !important;
 }
 
-.modal-box {
+.membership-modal-box {
   background: var(--card-white);
   padding: 44px 36px;
   border-radius: 28px;
@@ -228,7 +228,7 @@ h1, h2, .logo, .plan-price {
   position: relative;
 }
 
-.modal-close {
+.membership-modal-close {
   position: absolute;
   top: 24px;
   right: 26px;
@@ -238,20 +238,20 @@ h1, h2, .logo, .plan-price {
   line-height: 1;
 }
 
-.modal-box h2 {
+.membership-modal-box h2 {
   margin: 0 0 8px 0;
   font-size: 28px;
   text-transform: uppercase;
 }
 
-.modal-box p {
+.membership-modal-box p {
   font-size: 14px;
   color: var(--text-dark);
   margin: 0 0 24px 0;
 }
 
-.modal-box input,
-.modal-box select {
+.membership-modal-box input,
+.membership-modal-box select {
   width: 100%;
   padding: 14px 16px;
   margin-bottom: 14px;
@@ -263,14 +263,14 @@ h1, h2, .logo, .plan-price {
   color: var(--btn-dark);
 }
 
-.modal-box input:focus,
-.modal-box select:focus {
+.membership-modal-box input:focus,
+.membership-modal-box select:focus {
   outline: none;
   background-color: var(--card-white);
   border-color: var(--btn-dark);
 }
 
-.modal-submit {
+.membership-modal-submit {
   display: block;
   width: 100%;
   background-color: var(--btn-dark);
