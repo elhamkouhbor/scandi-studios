@@ -75,26 +75,56 @@
     </div>
   </section>
 
-  <section class="sektion beige" id="anmalan">
+ <section class="sektion beige" id="anmalan">
     <p class="liten-text">Anmälan</p>
     <h2>Anmäl dig till ett event</h2>
     <p>Du får gärna ta med en vän.</p>
-    <form action="tack.html" method="get">
-      <fieldset>
-        <legend>Välj event</legend>
-        <label><input type="radio" name="event" value="matcha" required> Matcha mornings</label>
-        <label><input type="radio" name="event" value="workshop"> Self-care workshops</label>
-        <label><input type="radio" name="event" value="mingel"> Mingelkvällar</label>
-        <label><input type="radio" name="event" value="frukost"> Frukostevent</label>
-      </fieldset>
-      <fieldset>
-        <legend>Dina uppgifter</legend>
-        <label>Namn <input type="text" name="namn" autocomplete="name" required></label>
-        <label>E-post <input type="email" name="epost" autocomplete="email" required></label>
-      </fieldset>
-      <button type="submit">Skicka anmälan</button>
-    </form>
+
+    <div class="booking-card">
+      <form>
+        <!-- Steg 1: Välj event -->
+        <div class="form-group">
+          <label class="field-label" for="event">01 — event</label>
+          <select id="event" name="event">
+            <option value="matcha">Matcha mornings</option>
+            <option value="workshop">Self-care workshops</option>
+            <option value="mingel">Mingelkvällar</option>
+            <option value="frukost">Frukostevent</option>
+          </select>
+        </div>
+
+        <!-- Steg 2: Antal personer -->
+        <div class="form-group">
+          <label class="field-label" for="antal">02 — antal personer</label>
+          <select id="antal" name="antal">
+            <option value="1">Bara jag</option>
+            <option value="2">Jag och en vän</option>
+          </select>
+        </div>
+
+        <!-- Steg 3: Kontaktuppgifter -->
+        <div class="form-group">
+          <label class="field-label" for="namn">03 — dina uppgifter</label>
+          <input type="text" id="namn" name="namn" placeholder="för- och efternamn">
+          <br>
+          <input type="email" id="epost" name="epost" placeholder="e-postadress" aria-label="E-postadress">
+        </div>
+
+        <!-- länk som öppnar popupen -->
+        <a href="#event-popup" class="submit-btn">Anmäl mig</a>
+      </form>
+    </div>
   </section>
+
+  <!-- popup när man har anmält sig (samma som på bokningssidan) -->
+  <div id="event-popup" class="booking-modal-overlay">
+    <div class="booking-modal-box">
+      <span class="booking-modal-tag">bekräftelse</span>
+      <h2>Vi ses där!</h2>
+      <p>Din anmälan är mottagen. Vi skickar mer information till din e-post.</p>
+      <a href="#anmalan" class="booking-close-btn">klar</a>
+    </div>
+  </div>
 
   <section class="sektion rosa">
     <p class="liten-text">Ny i Paris?</p>
