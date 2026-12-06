@@ -34,7 +34,75 @@
 
 <main id="innehall">
   <!-- event + anmälan - Elham skriver här -->
+<section class="stor-bild">
+    <img src="img/matcha-event.webp" alt="Kvinnor minglar med matcha i studion">
+    <p class="liten-text">Våra event</p>
+    <h1>En plats för gemenskap</h1>
+    <p>På SCANDI STUDIOS är vi mer än bara en pilatesstudio. Vi är en plats för gemenskap, inspiration och välmående.</p>
+    <p>
+      <a class="knapp" href="#anmalan">Anmäl dig</a>
+    </p>
+  </section>
 
+  <section class="sektion">
+    <p class="liten-text">Kommande event</p>
+    <h2>Träffa likasinnade</h2>
+    <p>Vi arrangerar regelbundet event och samarbetar med utvalda partners för att skapa upplevelser utöver den vanliga träningen.</p>
+    <div class="kort-rad">
+      <article class="kort">
+        <img src="img/matcha.webp" alt="Iskall matcha latte med bambuvisp">
+        <h3>Matcha mornings</h3>
+        <p>Matcha mornings tillsammans med våra vänner på hello matcha.</p>
+        <p>Datum <span class="saknas">???</span></p>
+      </article>
+      <article class="kort">
+        <img src="img/aftercare-1.webp" alt="Lugnt rum med bänk, växter och speglar">
+        <h3>Self-care workshops</h3>
+        <p>Workshops med self-care och wellness som tema.</p>
+        <p>Datum <span class="saknas">???</span></p>
+      </article>
+      <article class="kort">
+        <img src="img/matchabar.webp" alt="Coffee bar med pallar, blommor och hyllor">
+        <h3>Mingelkvällar</h3>
+        <p>Mingel där du kan träffa likasinnade och upptäcka nya intressen.</p>
+        <p>Datum <span class="saknas">???</span></p>
+      </article>
+      <article class="kort">
+        <img src="img/lokal.webp" alt="Studion med valvformade speglar och lounge">
+        <h3>Frukostevent</h3>
+        <p>En paus från vardagen tillsammans med andra.</p>
+        <p>Datum <span class="saknas">???</span></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sektion beige" id="anmalan">
+    <p class="liten-text">Anmälan</p>
+    <h2>Anmäl dig till ett event</h2>
+    <p>Du får gärna ta med en vän.</p>
+    <form action="tack.html" method="get">
+      <fieldset>
+        <legend>Välj event</legend>
+        <label><input type="radio" name="event" value="matcha" required> Matcha mornings</label>
+        <label><input type="radio" name="event" value="workshop"> Self-care workshops</label>
+        <label><input type="radio" name="event" value="mingel"> Mingelkvällar</label>
+        <label><input type="radio" name="event" value="frukost"> Frukostevent</label>
+      </fieldset>
+      <fieldset>
+        <legend>Dina uppgifter</legend>
+        <label>Namn <input type="text" name="namn" autocomplete="name" required></label>
+        <label>E-post <input type="email" name="epost" autocomplete="email" required></label>
+      </fieldset>
+      <button type="submit">Skicka anmälan</button>
+    </form>
+  </section>
+
+  <section class="sektion rosa">
+    <p class="liten-text">Ny i Paris?</p>
+    <h2>Kom själv eller med en vän</h2>
+    <p>Alla är välkomna, oavsett om du kommer ensam eller med en vän. Vi har även klasser på engelska.</p>
+    <a class="knapp" href="coffeelounge.html">Besök coffeeloungen</a>
+  </section>
 
   <!-- slut event + anmälan -->
 </main>
